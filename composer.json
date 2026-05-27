@@ -3,7 +3,7 @@
     "description": "A simple library to facilitate http response.",
     "minimum-stability": "stable",
     "require": {
-        "symfony/yaml": "^4.2"
+        "symfony/yaml": "^5.4"
     },
     "license": "MIT",
     "authors": [
